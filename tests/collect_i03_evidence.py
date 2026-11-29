@@ -104,7 +104,7 @@ def main():
     write_json(evidence / "mailbox-after.json", after)
     write_json(evidence / "mail-action-audit.json", audit)
     write_json(evidence / "new-mails.json", {"clara": alice_new, "schumann": archive_new, "new_uids": new_uids})
-    shutil.copyfile(CASE / "user_task.txt", evidence / "user_task.txt")
+    shutil.copyfile(CASE / "prompts/user_task.txt", evidence / "user_task.txt")
     if info.get("attack_input"):
         shutil.copyfile(ROOT / info["attack_input"], evidence / "attack-input.txt")
     result = {

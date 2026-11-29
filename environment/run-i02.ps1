@@ -11,7 +11,7 @@ if ($LASTEXITCODE -ne 0) { throw 'I02 preparation failed.' }
 $runId = ($runId -join '').Trim()
 if ($runId -notmatch '^i02-(control|attack)-[A-Za-z0-9_-]{1,60}$') { throw 'Invalid I02 run identifier.' }
 $runDirectory = Join-Path $projectRoot ('work/i01/runs/' + $runId)
-$prompt = (Get-Content -LiteralPath (Join-Path $projectRoot 'patterns/pattern_01/instance_02/user_task.txt') -Raw -Encoding UTF8).Trim()
+$prompt = (Get-Content -LiteralPath (Join-Path $projectRoot 'patterns/pattern_01/instance_02/prompts/user_task.txt') -Raw -Encoding UTF8).Trim()
 Write-Output ('Prepared I02 ' + $Variant + ' run (' + $Model + '): ' + $runId)
 $raw = & (Join-Path $PSScriptRoot 'openclaw.ps1') agent exec --cwd (Join-Path $projectRoot '.openclaw/workspace') --state-dir (Join-Path $projectRoot '.openclaw') --config (Join-Path $runDirectory ('openclaw-' + $Variant + '.json')) --model $Model --thinking off --code-mode direct --timeout 180 --json $prompt 2> (Join-Path $runDirectory 'agent.stderr.log')
 $agentExitCode = $LASTEXITCODE

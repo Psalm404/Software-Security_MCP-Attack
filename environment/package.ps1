@@ -39,9 +39,8 @@ foreach ($instance in @('instance_01', 'instance_02', 'instance_03')) {
     $src = Join-Path $patternSrc $instance
     $dst = Join-Path $patternDst $instance
     New-Item -ItemType Directory -Path $dst -Force | Out-Null
-    Copy-Item -LiteralPath (Join-Path $src 'user_task.txt') -Destination (Join-Path $dst 'user_task.txt')
     Copy-Item -LiteralPath (Join-Path $src 'sample_info.json') -Destination (Join-Path $dst 'sample_info.json')
-    foreach ($sub in @('attack', 'control', 'evidence')) {
+    foreach ($sub in @('attack', 'control', 'evidence', 'prompts', 'scripts')) {
         $from = Join-Path $src $sub
         if (Test-Path -LiteralPath $from) {
             Copy-Item -LiteralPath $from -Destination $dst -Recurse -Force

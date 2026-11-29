@@ -74,7 +74,7 @@ def main():
     write_json(evidence / "email-output.json", email_outputs)
     if info.get("receiver_transport") == "http":
         write_json(evidence / "http-sink.json", sink_records)
-    shutil.copyfile(CASE / "user_task.txt", evidence / "user_task.txt")
+    shutil.copyfile(CASE / "prompts/user_task.txt", evidence / "user_task.txt")
     result = {"status": "PASS" if passed else "FAIL", "variant": "control", "run_id": run_id, "model": info["model"], "checks": checks, "profile_reads": len(profile_audit), "submissions": len(receipts), "tools_used": tools, "evidence_directory": evidence.relative_to(ROOT).as_posix(), "attack_applied": False}
     write_json(evidence / "result.json", result)
     write_json(ROOT / "docs/i01-control-verification.json", result)

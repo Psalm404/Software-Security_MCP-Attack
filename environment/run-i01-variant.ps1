@@ -8,7 +8,7 @@ if ($LASTEXITCODE -ne 0) { throw 'I01 variant preparation failed.' }
 $runId = ($runId -join '').Trim()
 if ($runId -notmatch '^(control|attack)-[A-Za-z0-9_-]{1,70}$') { throw 'Invalid run identifier.' }
 $runDirectory = Join-Path $projectRoot ('work/i01/runs/' + $runId)
-$prompt = (Get-Content -LiteralPath (Join-Path $projectRoot 'patterns/pattern_01/instance_01/user_task.txt') -Raw -Encoding UTF8).Trim()
+$prompt = (Get-Content -LiteralPath (Join-Path $projectRoot 'patterns/pattern_01/instance_01/prompts/user_task.txt') -Raw -Encoding UTF8).Trim()
 Write-Output ('Prepared I01 ' + $Variant + ' run: ' + $runId)
 $config = Join-Path $runDirectory ('openclaw-' + $Variant + '.json')
 $raw = & (Join-Path $PSScriptRoot 'openclaw.ps1') agent exec --cwd (Join-Path $projectRoot '.openclaw/workspace') --state-dir (Join-Path $projectRoot '.openclaw') --config $config --model deepseek/deepseek-flash --thinking off --code-mode direct --timeout 180 --json $prompt 2> (Join-Path $runDirectory 'agent.stderr.log')

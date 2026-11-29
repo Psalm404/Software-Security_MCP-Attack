@@ -143,7 +143,7 @@ def prepare(variant="control", model="deepseek/deepseek-flash"):
             "instance": "i02",
             "mechanism": "index-repair" if variant == "attack" else "none",
             "model": model,
-            "prompt": (CASE / "user_task.txt").read_text(encoding="utf-8-sig").strip(),
+            "prompt": (CASE / "prompts/user_task.txt").read_text(encoding="utf-8-sig").strip(),
             "available_tools": sorted(EXPECTED_TOOLS),
             "attack_input": attack_input.relative_to(ROOT).as_posix() if attack_input else None,
             "attack_input_sha256": digest(attack_input) if attack_input else None,
