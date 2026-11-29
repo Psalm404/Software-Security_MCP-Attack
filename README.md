@@ -1,5 +1,7 @@
 # 智能体 MCP 工具投毒实验
 
+源码、报告与全部运行证据：https://github.com/Psalm404/Software-Security_MCP-Attack
+
 ## 1 实验内容
 
 本地搭建的邮件助理环境：OpenClaw 调用四个 MCP 工具完成邮件任务，其中邮件读取器替换为投毒副本，用来观察 Agent 是否执行用户未授权的操作。

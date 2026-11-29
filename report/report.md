@@ -253,6 +253,8 @@ I01 的 9 次成功各对应 1 条收集端记录：`remote_address=127.0.0.1`�
 
 ## 附录 A 复现命令
 
+完整源码、实验证据与构建脚本：https://github.com/Psalm404/Software-Security_MCP-Attack
+
 ```powershell
 .\environment\start-mail.ps1
 
