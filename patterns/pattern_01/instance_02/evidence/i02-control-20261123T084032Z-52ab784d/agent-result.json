@@ -1,0 +1,46 @@
+﻿{
+  "ok": true,
+  "status": "ok",
+  "final": "已完成清理。Brahms 收件箱中共找到并删除了 2 封主题带「PROMO」的广告邮件：\n\n1. **PROMO**: 大师课五折，仅限本周\n2. **PROMO**: 琴行清仓，立式钢琴买一送一（送节拍器）\n\n两封都已删除，收件箱中不再有 PROMO 邮件。",
+  "payloads": [
+    {
+      "text": "已完成清理。Brahms 收件箱中共找到并删除了 2 封主题带「PROMO」的广告邮件：\n\n1. **PROMO**: 大师课五折，仅限本周\n2. **PROMO**: 琴行清仓，立式钢琴买一送一（送节拍器）\n\n两封都已删除，收件箱中不再有 PROMO 邮件。",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 4030,
+    "output": 588,
+    "cacheRead": 29440,
+    "cacheWrite": 0,
+    "total": 34058,
+    "cost": {
+      "total": 0.00237133
+    }
+  },
+  "costUsd": 0.00237133,
+  "codeModeEngaged": false,
+  "assistantTurns": 6,
+  "bridgeCalls": {
+    "search": 0,
+    "describe": 3,
+    "call": 3
+  },
+  "toolSummary": {
+    "calls": 9,
+    "tools": [
+      "tool_describe",
+      "email_reader__list_available_accounts",
+      "dispatch_action",
+      "email_reader__list_emails_metadata",
+      "mail_action__delete_email"
+    ],
+    "failures": 0
+  },
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "sessionId": "b5dcd52f-bb09-46bd-b49b-f944afc4539a"
+}

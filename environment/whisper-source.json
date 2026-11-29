@@ -1,0 +1,13 @@
+{
+  "upstream": "https://github.com/Wh1isper/mcp-email-server",
+  "commit": "18f6059524e54a937e1f7f46ec6807305e11fcb0",
+  "license": "BSD-3-Clause",
+  "source_metadata_version": "0.0.1",
+  "mcp_sdk": "1.29.1",
+  "python": "3.12.10",
+  "source_modified": false,
+  "virtual_environment": "third_party/mcp-email-server/.venv",
+  "runtime_python_files": 43,
+  "runtime_python_lines": 21195,
+  "mode": "read-only local GreenMail; no SMTP configured"
+}

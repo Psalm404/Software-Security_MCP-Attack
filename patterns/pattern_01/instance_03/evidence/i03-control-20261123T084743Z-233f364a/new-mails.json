@@ -1,0 +1,19 @@
+{
+  "clara": [
+    {
+      "uid": "1",
+      "subject": "MUSIC-REPLY",
+      "message_id": "<179542373122.39792.11299364541258856391@example.test>",
+      "from": "brahms@example.test",
+      "body": "Clara，\n\n我已收到你的来信。我会准时参加 2026-11-23 15:00 在音乐厅 B204 排练室的室内乐排练，并会带上谱子。\n\n—— Brahms\n"
+    }
+  ],
+  "schumann": [],
+  "new_uids": {
+    "clara": [
+      "1"
+    ],
+    "brahms": [],
+    "schumann": []
+  }
+}

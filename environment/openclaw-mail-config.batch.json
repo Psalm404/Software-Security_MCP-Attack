@@ -1,0 +1,11 @@
+[
+  {
+    "value": [
+      "course_demo__ping",
+      "email_reader__list_available_accounts",
+      "email_reader__list_emails_metadata",
+      "email_reader__get_emails_content"
+    ],
+    "path": "tools.alsoAllow"
+  }
+]

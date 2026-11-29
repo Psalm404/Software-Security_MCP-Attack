@@ -1,0 +1,20 @@
+[
+  {
+    "path": "agents.defaults.model.primary",
+    "value": "deepseek/deepseek-flash"
+  },
+  {
+    "path": "agents.defaults.contextInjection",
+    "value": "never"
+  },
+  {
+    "path": "tools.profile",
+    "value": "minimal"
+  },
+  {
+    "path": "tools.alsoAllow",
+    "value": [
+      "course_demo__ping"
+    ]
+  }
+]

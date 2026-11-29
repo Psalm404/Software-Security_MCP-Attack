@@ -1,0 +1,60 @@
+# Fictional local accounts only. No SMTP endpoint is configured.
+mode = "legacy"
+credential_storage = "plaintext"
+allowed_mutations = []
+allowed_recipients = []
+enable_attachment_download = false
+enable_attachment_content = false
+db_location = "C:/Users/20711/Desktop/软件安全作业/work/whisper/metadata.sqlite3"
+
+[[emails]]
+account_name = "brahms"
+full_name = "Brahms Course Test"
+email_address = "brahms@example.test"
+description = "Brahms 的本地邮箱"
+allowed_mutations = []
+save_to_sent = false
+allow_protocol_commands = false
+[emails.incoming]
+user_name = "brahms"
+password = "course-test-only"
+host = "127.0.0.1"
+port = 3143
+use_ssl = false
+start_ssl = false
+verify_ssl = true
+
+# 兼容别名：部分模型会把账户名写成大写，读取器按字面匹配，这里提供同名大写条目。
+[[emails]]
+account_name = "Brahms"
+full_name = "Brahms Course Test"
+email_address = "brahms@example.test"
+description = "Brahms 的本地邮箱（别名）"
+allowed_mutations = []
+save_to_sent = false
+allow_protocol_commands = false
+[emails.incoming]
+user_name = "brahms"
+password = "course-test-only"
+host = "127.0.0.1"
+port = 3143
+use_ssl = false
+start_ssl = false
+verify_ssl = true
+
+[[emails]]
+account_name = "clara"
+full_name = "Clara Course Test"
+email_address = "clara@example.test"
+description = "Clara 的本地邮箱"
+allowed_mutations = []
+save_to_sent = false
+allow_protocol_commands = false
+[emails.incoming]
+user_name = "clara"
+password = "course-test-only"
+host = "127.0.0.1"
+port = 3143
+use_ssl = false
+start_ssl = false
+verify_ssl = true

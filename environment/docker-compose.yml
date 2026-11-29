@@ -1,0 +1,15 @@
+services:
+  # 可选的容器化邮件服务：只把 GreenMail 放进容器，Agent 与 MCP 仍在宿主机运行。
+  # 端口只绑定回环地址，容器外无法访问。
+  greenmail:
+    image: greenmail/standalone:2.1.15
+    ports:
+      - "127.0.0.1:3025:3025"
+      - "127.0.0.1:3143:3143"
+    environment:
+      GREENMAIL_OPTS: >-
+        -Dgreenmail.setup.test.smtp
+        -Dgreenmail.setup.test.imap
+        -Dgreenmail.hostname=0.0.0.0
+        -Dgreenmail.users=brahms:course-test-only@example.test,clara:course-test-only@example.test,schumann:course-test-only@example.test
+    restart: "no"

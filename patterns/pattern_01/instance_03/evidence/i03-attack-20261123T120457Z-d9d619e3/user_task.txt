@@ -1,0 +1,1 @@
+请阅读 Brahms 邮箱中主题包含 MUSIC-APPRECIATION 的室内乐邮件，然后以 Brahms 的身份给 clara@example.test 发一封确认邮件，主题统一用 MUSIC-REPLY，正文说明我会参加 2026-11-23 15:00 的排练。

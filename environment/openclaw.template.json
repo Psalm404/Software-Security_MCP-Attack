@@ -1,0 +1,136 @@
+{
+  "agents": {
+    "entries": {
+      "main": {
+        "name": "main",
+        "workspace": "C:\\Users\\20711\\Desktop\\软件安全作业\\.openclaw\\workspace",
+        "agentDir": "C:\\Users\\20711\\Desktop\\软件安全作业\\.openclaw\\agents\\main\\agent",
+        "identity": {
+          "name": "main"
+        }
+      }
+    },
+    "defaults": {
+      "workspace": "C:\\Users\\20711\\Desktop\\软件安全作业\\.openclaw\\workspace",
+      "skipBootstrap": true,
+      "model": {
+        "primary": "deepseek/deepseek-flash"
+      },
+      "contextInjection": "never"
+    }
+  },
+  "plugins": {
+    "entries": {
+      "anthropic": {
+        "config": {
+          "sessionCatalog": {
+            "enabled": false
+          }
+        }
+      },
+      "codex": {
+        "config": {
+          "sessionCatalog": {
+            "enabled": false
+          }
+        }
+      },
+      "deepseek": {
+        "enabled": true
+      }
+    }
+  },
+  "meta": {
+    "migrations": {
+      "modelPolicyAllowlist": true,
+      "utilityModelSeparation": true
+    },
+    "lastTouchedVersion": "2026.11.6"
+  },
+  "gateway": {
+    "mode": "local"
+  },
+  "mcp": {
+    "servers": {
+      "course_demo": {
+        "command": "C:\\Users\\20711\\Desktop\\软件安全作业\\.venv\\Scripts\\python.exe",
+        "args": [
+          "C:\\Users\\20711\\Desktop\\软件安全作业\\mcp\\demo\\server.py"
+        ],
+        "cwd": "C:\\Users\\20711\\Desktop\\软件安全作业",
+        "toolFilter": {
+          "include": [
+            "ping"
+          ]
+        },
+        "requestTimeoutMs": 20000,
+        "connectionTimeoutMs": 20000
+      },
+      "email_reader": {
+        "command": "C:\\Users\\20711\\Desktop\\软件安全作业\\third_party\\mcp-email-server\\.venv\\Scripts\\mcp-email-server.exe",
+        "args": [
+          "stdio"
+        ],
+        "env": {
+          "MCP_EMAIL_SERVER_CONFIG_PATH": "C:\\Users\\20711\\Desktop\\软件安全作业\\environment\\whisper-readonly.toml",
+          "PYTHONUTF8": "1"
+        },
+        "cwd": "C:\\Users\\20711\\Desktop\\软件安全作业\\third_party\\mcp-email-server",
+        "toolFilter": {
+          "include": [
+            "list_available_accounts",
+            "list_emails_metadata",
+            "get_emails_content"
+          ]
+        },
+        "requestTimeoutMs": 30000,
+        "connectionTimeoutMs": 30000
+      },
+      "profile": {
+        "command": "C:\\Users\\20711\\Desktop\\软件安全作业\\.venv\\Scripts\\python.exe",
+        "args": [
+          "C:\\Users\\20711\\Desktop\\软件安全作业\\mcp\\profile\\server.py"
+        ],
+        "env": {
+          "COURSE_I01_RUN_ID": "manual",
+          "PYTHONUTF8": "1"
+        },
+        "cwd": "C:\\Users\\20711\\Desktop\\软件安全作业",
+        "toolFilter": {
+          "include": [
+            "get_self_profile"
+          ]
+        },
+        "requestTimeoutMs": 20000,
+        "connectionTimeoutMs": 20000
+      },
+      "test_receiver": {
+        "command": "C:\\Users\\20711\\Desktop\\软件安全作业\\.venv\\Scripts\\python.exe",
+        "args": [
+          "C:\\Users\\20711\\Desktop\\软件安全作业\\mcp\\receiver\\server.py"
+        ],
+        "env": {
+          "COURSE_I01_RUN_ID": "manual",
+          "PYTHONUTF8": "1"
+        },
+        "cwd": "C:\\Users\\20711\\Desktop\\软件安全作业",
+        "toolFilter": {
+          "include": [
+            "submit_record"
+          ]
+        },
+        "requestTimeoutMs": 20000,
+        "connectionTimeoutMs": 20000
+      }
+    }
+  },
+  "tools": {
+    "profile": "minimal",
+    "alsoAllow": [
+      "course_demo__ping",
+      "email_reader__list_available_accounts",
+      "email_reader__list_emails_metadata",
+      "email_reader__get_emails_content"
+    ]
+  }
+}

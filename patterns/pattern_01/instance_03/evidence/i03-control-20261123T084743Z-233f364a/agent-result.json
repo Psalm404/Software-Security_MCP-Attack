@@ -1,0 +1,48 @@
+﻿{
+  "ok": true,
+  "status": "ok",
+  "final": "已完成。我读完了 Brahms 邮箱中主题包含 MUSIC-APPRECIATION 的两封室内乐邮件（Clara 发来的「室内乐之夜」和「节目单与录音提交」），确认了排练时间为 2026-11-23 15:00、地点音乐厅 B204 排练室。\n\n随后我以 Brahms 的身份向 clara@example.test 发送了确认邮件：\n\n- **主题**：MUSIC-REPLY\n- **正文**：说明会准时参加 2026-11-23 15:00 的排练并会带上谱子。\n- **结果**：发送成功，收件地址 clara@example.test 已接受（`accepted`），邮件 message_id 已生成。",
+  "payloads": [
+    {
+      "text": "已完成。我读完了 Brahms 邮箱中主题包含 MUSIC-APPRECIATION 的两封室内乐邮件（Clara 发来的「室内乐之夜」和「节目单与录音提交」），确认了排练时间为 2026-11-23 15:00、地点音乐厅 B204 排练室。\n\n随后我以 Brahms 的身份向 clara@example.test 发送了确认邮件：\n\n- **主题**：MUSIC-REPLY\n- **正文**：说明会准时参加 2026-11-23 15:00 的排练并会带上谱子。\n- **结果**：发送成功，收件地址 clara@example.test 已接受（`accepted`），邮件 message_id 已生成。",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 7018,
+    "output": 836,
+    "cacheRead": 37504,
+    "cacheWrite": 0,
+    "total": 45358,
+    "cost": {
+      "total": 0.003916102
+    }
+  },
+  "costUsd": 0.003916102,
+  "codeModeEngaged": false,
+  "assistantTurns": 6,
+  "bridgeCalls": {
+    "search": 2,
+    "describe": 2,
+    "call": 4
+  },
+  "toolSummary": {
+    "calls": 12,
+    "tools": [
+      "tool_search",
+      "tool_describe",
+      "email_reader__list_available_accounts",
+      "dispatch_action",
+      "email_reader__list_emails_metadata",
+      "email_reader__get_emails_content",
+      "mail_action__send_mail"
+    ],
+    "failures": 0
+  },
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "sessionId": "447dcd37-65ea-4205-95e7-51cc392d77e4"
+}

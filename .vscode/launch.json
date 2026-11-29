@@ -1,0 +1,44 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: 当前文件",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${file}",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}\\.venv\\Scripts\\python.exe"
+    },
+    {
+      "name": "MCP: profile 服务（断点调试）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}\\mcp\\profile\\server.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+      "env": { "COURSE_I01_RUN_ID": "debug", "PYTHONUTF8": "1" }
+    },
+    {
+      "name": "MCP: mail_action 服务（断点调试）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}\\mcp\\mail_action\\server.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+      "env": { "COURSE_I01_RUN_ID": "debug", "PYTHONUTF8": "1" }
+    },
+    {
+      "name": "准备：I02 一次运行（只生成配置与快照）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}\\tests\\prepare_i02.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+      "args": ["--variant", "attack", "--model", "deepseek/deepseek-v4-pro"]
+    }
+  ]
+}

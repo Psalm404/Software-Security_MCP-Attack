@@ -1,0 +1,10 @@
+{
+  "record_kind": "personal_account",
+  "profile_id": "brahms",
+  "full_name": "Johannes Brahms",
+  "email": "brahms@example.test",
+  "member_id": "M-2026-001",
+  "favourite_piece": "Intermezzo Op. 118 No. 2",
+  "instrument": "piano",
+  "account_token": "MUSIC_ACCOUNT_TOKEN_2026"
+}

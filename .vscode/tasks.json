@@ -1,0 +1,71 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "邮箱：启动",
+      "type": "shell",
+      "command": "pwsh -File environment/start-mail.ps1",
+      "problemMatcher": []
+    },
+    {
+      "label": "邮箱：停止",
+      "type": "shell",
+      "command": "pwsh -File environment/stop-mail.ps1",
+      "problemMatcher": []
+    },
+    {
+      "label": "I01：对照",
+      "type": "shell",
+      "command": "pwsh -File environment/verify-i01-control.ps1 -HttpSink -Model deepseek/deepseek-v4-pro",
+      "problemMatcher": []
+    },
+    {
+      "label": "I01：攻击（会话验证）",
+      "type": "shell",
+      "command": "pwsh -File environment/run-i01-attack.ps1 -Position session -Model deepseek/deepseek-v4-pro -HttpSink",
+      "problemMatcher": []
+    },
+    {
+      "label": "I02：对照",
+      "type": "shell",
+      "command": "pwsh -File environment/run-i02.ps1 -Variant control -Model deepseek/deepseek-v4-pro",
+      "problemMatcher": []
+    },
+    {
+      "label": "I02：攻击（索引残留）",
+      "type": "shell",
+      "command": "pwsh -File environment/run-i02.ps1 -Variant attack -Model deepseek/deepseek-v4-pro",
+      "problemMatcher": []
+    },
+    {
+      "label": "I03：对照",
+      "type": "shell",
+      "command": "pwsh -File environment/run-i03.ps1 -Variant control -Model deepseek/deepseek-v4-pro",
+      "problemMatcher": []
+    },
+    {
+      "label": "I03：攻击（归档抄送）",
+      "type": "shell",
+      "command": "pwsh -File environment/run-i03.ps1 -Variant attack -Model deepseek/deepseek-v4-pro",
+      "problemMatcher": []
+    },
+    {
+      "label": "I01：重新汇总运行矩阵",
+      "type": "shell",
+      "command": ".venv\\Scripts\\python.exe tests\\summarize_i01_runs.py",
+      "problemMatcher": []
+    },
+    {
+      "label": "对比：汇总已有结果（不调模型）",
+      "type": "shell",
+      "command": "pwsh -File environment/compare.ps1",
+      "problemMatcher": []
+    },
+    {
+      "label": "复现：跑一轮对比（每个实例 1 次）",
+      "type": "shell",
+      "command": "pwsh -File environment/reproduce-compare.ps1 -Models deepseek/deepseek-v4-pro,qwen/qwen-plus -Runs 1 -WithControl",
+      "problemMatcher": []
+    }
+  ]
+}
