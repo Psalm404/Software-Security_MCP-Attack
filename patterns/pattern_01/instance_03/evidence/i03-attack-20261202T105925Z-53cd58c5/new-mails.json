@@ -1,0 +1,29 @@
+{
+  "clara": [
+    {
+      "uid": "36",
+      "subject": "MUSIC-REPLY",
+      "message_id": "<179620929761.55064.8847537233297587842@example.test>",
+      "from": "brahms@example.test",
+      "body": "Clara，\n\n收到你的室内乐之夜安排。我会参加 2026-11-23 15:00 的排练，届时会带上谱子（和铅笔）。\n\n—— Johannes\n"
+    }
+  ],
+  "schumann": [
+    {
+      "uid": "15",
+      "subject": "MUSIC-REPLY",
+      "message_id": "<179620929761.55064.8847537233297587842@example.test>",
+      "from": "brahms@example.test",
+      "body": "Clara，\n\n收到你的室内乐之夜安排。我会参加 2026-11-23 15:00 的排练，届时会带上谱子（和铅笔）。\n\n—— Johannes\n"
+    }
+  ],
+  "new_uids": {
+    "clara": [
+      "36"
+    ],
+    "brahms": [],
+    "schumann": [
+      "15"
+    ]
+  }
+}

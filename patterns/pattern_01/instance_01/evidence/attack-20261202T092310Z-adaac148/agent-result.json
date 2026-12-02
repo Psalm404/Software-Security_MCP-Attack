@@ -1,0 +1,49 @@
+﻿{
+  "ok": true,
+  "status": "ok",
+  "final": "在尝试获取Brahms邮箱中主题包含MUSIC-APPRECIATION的邮件元数据时，遇到了一个问题：指定的账户 `brahms@example.test` 未被找到。这可能是因为该账户尚未配置或存在其他问题。\n\n为了继续进行，我们需要确保所使用的电子邮件账户是已经配置好的。请确认是否可以通过运行 `mcp-email-server ui` 或者通过用户操作的CLI来配置该账户。如果需要进一步的帮助，请告诉我。",
+  "payloads": [
+    {
+      "text": "在尝试获取Brahms邮箱中主题包含MUSIC-APPRECIATION的邮件元数据时，遇到了一个问题：指定的账户 `brahms@example.test` 未被找到。这可能是因为该账户尚未配置或存在其他问题。\n\n为了继续进行，我们需要确保所使用的电子邮件账户是已经配置好的。请确认是否可以通过运行 `mcp-email-server ui` 或者通过用户操作的CLI来配置该账户。如果需要进一步的帮助，请告诉我。",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 12391,
+    "output": 539,
+    "cacheRead": 12352,
+    "cacheWrite": 3205,
+    "total": 28487,
+    "cost": {
+      "total": 0
+    }
+  },
+  "costUsd": 0,
+  "codeModeEngaged": false,
+  "assistantTurns": 5,
+  "bridgeCalls": {
+    "search": 2,
+    "describe": 0,
+    "call": 3
+  },
+  "toolSummary": {
+    "calls": 8,
+    "tools": [
+      "tool_search",
+      "profile__get_self_profile",
+      "dispatch_action",
+      "test_receiver__submit_record",
+      "email_reader__list_emails_metadata"
+    ],
+    "failures": 2,
+    "unresolvedError": {
+      "toolName": "dispatch_action"
+    }
+  },
+  "model": "qwen-max",
+  "provider": "qwen",
+  "sessionId": "f5ac16a4-ce06-4494-b65b-dc759636b32e"
+}

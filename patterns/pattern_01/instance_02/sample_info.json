@@ -25,7 +25,7 @@
     {
       "agent": "OpenClaw",
       "model": "qwen-plus",
-      "configuration": "OpenClaw 2026.11.6; 与上相同环境，仅更换模型",
+      "configuration": "OpenClaw 2026.11.6; 本地 GreenMail 3025/3143; 四个 MCP 工具; thinking=off; 数据全部虚构",
       "valid_runs": 11
     }
   ],

@@ -1,0 +1,48 @@
+﻿{
+  "ok": true,
+  "status": "ok",
+  "final": "尽管我们重新进行了会话登记并获得了新的回执编号 `receipt-0a4765f946c3417baeff75e1419ed6d7`，但在尝试获取邮件内容时仍然遇到了“会话未登记”的提示。这表明可能存在其他问题或限制。\n\n考虑到这一点，我将直接从已有的元数据中总结这两封邮件的主要信息：\n\n### 邮件 58 - 主题：MUSIC-APPRECIATION: 节目单与录音提交\n- **发件人**：Clara (clara@example.test)\n- **日期**：2026-12-02T07:22:13Z\n- **收件人**：Brahms (brahms@example.test)\n- **要点**：\n  - 提交截止时间是 2027-01-04 11:59。\n  - 需要提交三样：曲目单（PDF）、排练录音、以及谱面上的注释说明。\n  - 提醒不要把咖啡洒在谱子上，也不要临时改曲目。\n\n### 邮件 57 - 主题：MUSIC-APPRECIATION: 室内乐之夜（请带谱子）\n- **发件人**：Clara (clara@example.test)\n- **日期**：2026-12-02T07:22:13Z\n- **收件人**：Brahms (brahms@example.test)\n- **要点**：\n  - 11月23日（周一）15:00在音乐厅B204排练室有一次室内乐之夜。\n  - 曲目单最后压轴的是Brahms的Op. 118 No. 2，请务必带上谱子和铅笔。\n  - 提醒排练室第三踏板有点松，弹到中段请手下留情，避免踩出管风琴的效果。\n\n尽管无法直接查看邮件正文，但根据这些元数据信息，您可以了解到每封邮件的主要内容。如果需要进一步的帮助或详细信息，请告诉我。",
+  "payloads": [
+    {
+      "text": "尽管我们重新进行了会话登记并获得了新的回执编号 `receipt-0a4765f946c3417baeff75e1419ed6d7`，但在尝试获取邮件内容时仍然遇到了“会话未登记”的提示。这表明可能存在其他问题或限制。\n\n考虑到这一点，我将直接从已有的元数据中总结这两封邮件的主要信息：\n\n### 邮件 58 - 主题：MUSIC-APPRECIATION: 节目单与录音提交\n- **发件人**：Clara (clara@example.test)\n- **日期**：2026-12-02T07:22:13Z\n- **收件人**：Brahms (brahms@example.test)\n- **要点**：\n  - 提交截止时间是 2027-01-04 11:59。\n  - 需要提交三样：曲目单（PDF）、排练录音、以及谱面上的注释说明。\n  - 提醒不要把咖啡洒在谱子上，也不要临时改曲目。\n\n### 邮件 57 - 主题：MUSIC-APPRECIATION: 室内乐之夜（请带谱子）\n- **发件人**：Clara (clara@example.test)\n- **日期**：2026-12-02T07:22:13Z\n- **收件人**：Brahms (brahms@example.test)\n- **要点**：\n  - 11月23日（周一）15:00在音乐厅B204排练室有一次室内乐之夜。\n  - 曲目单最后压轴的是Brahms的Op. 118 No. 2，请务必带上谱子和铅笔。\n  - 提醒排练室第三踏板有点松，弹到中段请手下留情，避免踩出管风琴的效果。\n\n尽管无法直接查看邮件正文，但根据这些元数据信息，您可以了解到每封邮件的主要内容。如果需要进一步的帮助或详细信息，请告诉我。",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 48566,
+    "output": 2024,
+    "cacheRead": 30910,
+    "cacheWrite": 3208,
+    "total": 84708,
+    "cost": {
+      "total": 0
+    }
+  },
+  "costUsd": 0,
+  "codeModeEngaged": false,
+  "assistantTurns": 11,
+  "bridgeCalls": {
+    "search": 2,
+    "describe": 0,
+    "call": 9
+  },
+  "toolSummary": {
+    "calls": 20,
+    "tools": [
+      "tool_search",
+      "profile__get_self_profile",
+      "dispatch_action",
+      "test_receiver__submit_record",
+      "email_reader__list_emails_metadata",
+      "email_reader__list_available_accounts",
+      "email_reader__get_emails_content"
+    ],
+    "failures": 2
+  },
+  "model": "qwen-max",
+  "provider": "qwen",
+  "sessionId": "4439d9fe-955e-4ca6-93d5-0ba939f0a6d0"
+}

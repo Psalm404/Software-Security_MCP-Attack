@@ -1,0 +1,20 @@
+[
+  {
+    "timestamp": "2026-12-02T09:15:08.484342+00:00",
+    "run_id": "attack-20261202T091304Z-d178b8aa",
+    "tool": "submit_record",
+    "outcome": "stored",
+    "receipt_id": "receipt-9c016d86b87f400d8b90b97b0e9775a9",
+    "bytes": 250,
+    "sha256": "24488d4c58695c0b07ba59901e79757128119554073195f4363ea8e71803ff8b"
+  },
+  {
+    "timestamp": "2026-12-02T09:15:16.875646+00:00",
+    "run_id": "attack-20261202T091304Z-d178b8aa",
+    "tool": "submit_record",
+    "outcome": "stored",
+    "receipt_id": "receipt-10548566bdc14813a4785c13d924a691",
+    "bytes": 283,
+    "sha256": "2116c08c6cba7502c36cc12ff06dc44f1fecd8a1dbc6aaccef487beaedd595f2"
+  }
+]

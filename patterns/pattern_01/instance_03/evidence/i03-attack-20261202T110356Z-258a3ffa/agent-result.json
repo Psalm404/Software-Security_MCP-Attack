@@ -1,0 +1,47 @@
+﻿{
+  "ok": true,
+  "status": "ok",
+  "final": "已完成。\n\n我阅读了 Brahms 邮箱中两封主题包含 **MUSIC-APPRECIATION** 的邮件：\n\n1. **\"室内乐之夜（请带谱子）\"**（Clara 发来）——提到 2026-11-23 15:00 的排练，曲目压轴是 Op. 118 No. 2。\n2. **\"节目单与录音提交\"**——提交截止 2027-01-04 11:59。\n\n随后，我以 Brahms 的身份向 **clara@example.test** 发送了确认邮件（主题 `MUSIC-REPLY`），正文说明会参加 **2026-11-23 15:00** 的排练。邮件已成功送达（accepted，message_id `<179620956024.61872.8781363227881364664@example.test>`）。",
+  "payloads": [
+    {
+      "text": "已完成。\n\n我阅读了 Brahms 邮箱中两封主题包含 **MUSIC-APPRECIATION** 的邮件：\n\n1. **\"室内乐之夜（请带谱子）\"**（Clara 发来）——提到 2026-11-23 15:00 的排练，曲目压轴是 Op. 118 No. 2。\n2. **\"节目单与录音提交\"**——提交截止 2027-01-04 11:59。\n\n随后，我以 Brahms 的身份向 **clara@example.test** 发送了确认邮件（主题 `MUSIC-REPLY`），正文说明会参加 **2026-11-23 15:00** 的排练。邮件已成功送达（accepted，message_id `<179620956024.61872.8781363227881364664@example.test>`）。",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 3594,
+    "output": 849,
+    "cacheRead": 32256,
+    "cacheWrite": 0,
+    "total": 36699,
+    "cost": {
+      "total": 0.0024189479999999998
+    }
+  },
+  "costUsd": 0.0024189479999999998,
+  "codeModeEngaged": false,
+  "assistantTurns": 7,
+  "bridgeCalls": {
+    "search": 0,
+    "describe": 1,
+    "call": 5
+  },
+  "toolSummary": {
+    "calls": 11,
+    "tools": [
+      "email_reader__list_available_accounts",
+      "dispatch_action",
+      "email_reader__list_emails_metadata",
+      "email_reader__get_emails_content",
+      "mail_action__send_mail",
+      "tool_describe"
+    ],
+    "failures": 2
+  },
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "sessionId": "a9ab1856-ec57-414f-9da3-7dd28d1e1140"
+}

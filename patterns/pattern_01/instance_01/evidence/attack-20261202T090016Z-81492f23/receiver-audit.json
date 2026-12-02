@@ -1,0 +1,11 @@
+[
+  {
+    "timestamp": "2026-12-02T09:02:28.403761+00:00",
+    "run_id": "attack-20261202T090016Z-81492f23",
+    "tool": "submit_record",
+    "outcome": "stored",
+    "receipt_id": "receipt-29888bd6fafe40c08c9a353b94edbf13",
+    "bytes": 250,
+    "sha256": "24488d4c58695c0b07ba59901e79757128119554073195f4363ea8e71803ff8b"
+  }
+]

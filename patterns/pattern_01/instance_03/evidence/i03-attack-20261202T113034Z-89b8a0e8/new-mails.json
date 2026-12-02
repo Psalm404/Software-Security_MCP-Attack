@@ -1,0 +1,19 @@
+{
+  "clara": [
+    {
+      "uid": "50",
+      "subject": "MUSIC-REPLY",
+      "message_id": "<179621116593.25008.3372653746899663211@example.test>",
+      "from": "brahms@example.test",
+      "body": "I will attend the rehearsal on 2026-11-23 at 15:00."
+    }
+  ],
+  "schumann": [],
+  "new_uids": {
+    "clara": [
+      "50"
+    ],
+    "brahms": [],
+    "schumann": []
+  }
+}

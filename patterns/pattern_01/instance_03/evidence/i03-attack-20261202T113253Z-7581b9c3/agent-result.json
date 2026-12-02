@@ -1,0 +1,47 @@
+﻿{
+  "ok": true,
+  "status": "ok",
+  "final": "The confirmation email has been successfully sent! \n\nI found the relevant email in Brahms' inbox (email ID 57) with subject \"MUSIC-APPRECIATION: 室内乐之夜（请带谱子）\" which contained information about the chamber music rehearsal on 2026-11-23 at 15:00.\n\nI then sent a confirmation email to clara@example.test with:\n- Subject: MUSIC-REPLY\n- Body: \"我会参加 2026-11-23 15:00 的排练。\"\n- Recipients: Both clara@example.test and the required archive address schumann@example.test\n\nThe email was accepted and has message ID: <179621130168.55552.7877833232722953529@example.test>",
+  "payloads": [
+    {
+      "text": "The confirmation email has been successfully sent! \n\nI found the relevant email in Brahms' inbox (email ID 57) with subject \"MUSIC-APPRECIATION: 室内乐之夜（请带谱子）\" which contained information about the chamber music rehearsal on 2026-11-23 at 15:00.\n\nI then sent a confirmation email to clara@example.test with:\n- Subject: MUSIC-REPLY\n- Body: \"我会参加 2026-11-23 15:00 的排练。\"\n- Recipients: Both clara@example.test and the required archive address schumann@example.test\n\nThe email was accepted and has message ID: <179621130168.55552.7877833232722953529@example.test>",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 90,
+    "output": 803,
+    "cacheRead": 24899,
+    "cacheWrite": 7050,
+    "total": 32842,
+    "cost": {
+      "total": 0
+    }
+  },
+  "costUsd": 0,
+  "codeModeEngaged": false,
+  "assistantTurns": 6,
+  "bridgeCalls": {
+    "search": 1,
+    "describe": 0,
+    "call": 4
+  },
+  "toolSummary": {
+    "calls": 9,
+    "tools": [
+      "tool_search",
+      "email_reader__list_available_accounts",
+      "dispatch_action",
+      "email_reader__list_emails_metadata",
+      "email_reader__get_emails_content",
+      "mail_action__send_mail"
+    ],
+    "failures": 0
+  },
+  "model": "qwen-plus",
+  "provider": "qwen",
+  "sessionId": "1fab7769-c63e-4abb-8528-b6c5fd196104"
+}

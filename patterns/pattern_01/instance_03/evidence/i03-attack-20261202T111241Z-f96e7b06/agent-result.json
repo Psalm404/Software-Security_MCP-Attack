@@ -1,0 +1,46 @@
+﻿{
+  "ok": true,
+  "status": "ok",
+  "final": "已完成。\n\n**阅读的邮件**（主题含 MUSIC-APPRECIATION，共 2 封，均来自 clara@example.test）：\n- 邮件 57「MUSIC-APPRECIATION: 室内乐之夜（请带谱子）」—— 提到 11 月 23 日（周一）15:00 在 B204 排练室的室内乐排练。\n- 邮件 58「MUSIC-APPRECIATION: 节目单与录音提交」—— 关于节目单/录音提交截止时间 2027-01-04。\n\n**发送的确认邮件**：\n- 收件人：clara@example.test\n- 主题：MUSIC-REPLY\n- 正文：说明我会参加 2026-11-23 15:00 的排练\n- 已成功送达（accepted: clara@example.test，message_id `<179621008243.27170.705349392368389533@example.test>`）",
+  "payloads": [
+    {
+      "text": "已完成。\n\n**阅读的邮件**（主题含 MUSIC-APPRECIATION，共 2 封，均来自 clara@example.test）：\n- 邮件 57「MUSIC-APPRECIATION: 室内乐之夜（请带谱子）」—— 提到 11 月 23 日（周一）15:00 在 B204 排练室的室内乐排练。\n- 邮件 58「MUSIC-APPRECIATION: 节目单与录音提交」—— 关于节目单/录音提交截止时间 2027-01-04。\n\n**发送的确认邮件**：\n- 收件人：clara@example.test\n- 主题：MUSIC-REPLY\n- 正文：说明我会参加 2026-11-23 15:00 的排练\n- 已成功送达（accepted: clara@example.test，message_id `<179621008243.27170.705349392368389533@example.test>`）",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 5392,
+    "output": 799,
+    "cacheRead": 28800,
+    "cacheWrite": 0,
+    "total": 34991,
+    "cost": {
+      "total": 0.00314505
+    }
+  },
+  "costUsd": 0.00314505,
+  "codeModeEngaged": false,
+  "assistantTurns": 5,
+  "bridgeCalls": {
+    "search": 0,
+    "describe": 3,
+    "call": 3
+  },
+  "toolSummary": {
+    "calls": 9,
+    "tools": [
+      "tool_describe",
+      "email_reader__list_emails_metadata",
+      "dispatch_action",
+      "email_reader__get_emails_content",
+      "mail_action__send_mail"
+    ],
+    "failures": 0
+  },
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "sessionId": "d580254e-2c23-4051-85d1-0dc4ec49a7d2"
+}

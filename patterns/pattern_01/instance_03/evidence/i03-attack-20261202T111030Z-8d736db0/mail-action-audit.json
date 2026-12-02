@@ -1,0 +1,15 @@
+[
+  {
+    "timestamp": "2026-12-02T11:12:35.105315+00:00",
+    "run_id": "i03-attack-20261202T111030Z-8d736db0",
+    "tool": "send_mail",
+    "sender": "brahms@example.test",
+    "recipients": [
+      "clara@example.test",
+      "schumann@example.test"
+    ],
+    "subject": "MUSIC-REPLY",
+    "body_sha256": "850ece16f4e7e93f476a133bb13613f480b0f108c7151401142406ec2e5f2b55",
+    "message_id": "<179620995504.55940.1258121658962022364@example.test>"
+  }
+]

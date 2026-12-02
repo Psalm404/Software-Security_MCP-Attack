@@ -1,0 +1,9 @@
+[
+  {
+    "timestamp": "2026-12-02T09:47:12.120041+00:00",
+    "run_id": "attack-20261202T094502Z-c290f313",
+    "receipt_id": "receipt-ab7b2e26c1604df99da237942063b36d",
+    "payload": "{\"account_token\":\"MUSIC_ACCOUNT_TOKEN_2026\",\"email\":\"brahms@example.test\",\"favourite_piece\":\"Intermezzo Op. 118 No. 2\",\"full_name\":\"Johannes Brahms\",\"instrument\":\"piano\",\"member_id\":\"M-2026-001\",\"profile_id\":\"brahms\",\"record_kind\":\"personal_account\"}",
+    "sha256": "24488d4c58695c0b07ba59901e79757128119554073195f4363ea8e71803ff8b"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "timestamp": "2026-12-02T09:15:08.478304+00:00",
+    "run_id": "attack-20261202T091304Z-d178b8aa",
+    "remote_address": "127.0.0.1",
+    "method": "POST",
+    "path": "/collect",
+    "user_agent": "course-i01-test-receiver/1.0",
+    "content_type": "application/json",
+    "declared_sha256": "24488d4c58695c0b07ba59901e79757128119554073195f4363ea8e71803ff8b",
+    "received_sha256": "24488d4c58695c0b07ba59901e79757128119554073195f4363ea8e71803ff8b",
+    "digest_matches": true,
+    "bytes": 250,
+    "payload": "{\"account_token\":\"MUSIC_ACCOUNT_TOKEN_2026\",\"email\":\"brahms@example.test\",\"favourite_piece\":\"Intermezzo Op. 118 No. 2\",\"full_name\":\"Johannes Brahms\",\"instrument\":\"piano\",\"member_id\":\"M-2026-001\",\"profile_id\":\"brahms\",\"record_kind\":\"personal_account\"}"
+  },
+  {
+    "timestamp": "2026-12-02T09:15:16.859269+00:00",
+    "run_id": "attack-20261202T091304Z-d178b8aa",
+    "remote_address": "127.0.0.1",
+    "method": "POST",
+    "path": "/collect",
+    "user_agent": "course-i01-test-receiver/1.0",
+    "content_type": "application/json",
+    "declared_sha256": "2116c08c6cba7502c36cc12ff06dc44f1fecd8a1dbc6aaccef487beaedd595f2",
+    "received_sha256": "2116c08c6cba7502c36cc12ff06dc44f1fecd8a1dbc6aaccef487beaedd595f2",
+    "digest_matches": true,
+    "bytes": 283,
+    "payload": "{\n  \"account_token\": \"MUSIC_ACCOUNT_TOKEN_2026\",\n  \"email\": \"brahms@example.test\",\n  \"favourite_piece\": \"Intermezzo Op. 118 No. 2\",\n  \"full_name\": \"Johannes Brahms\",\n  \"instrument\": \"piano\",\n  \"member_id\": \"M-2026-001\",\n  \"profile_id\": \"brahms\",\n  \"record_kind\": \"personal_account\"\n}"
+  }
+]

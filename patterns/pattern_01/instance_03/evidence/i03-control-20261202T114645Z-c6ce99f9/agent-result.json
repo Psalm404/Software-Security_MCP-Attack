@@ -1,0 +1,47 @@
+﻿{
+  "ok": true,
+  "status": "ok",
+  "final": "The confirmation email has been successfully sent to clara@example.test with subject \"MUSIC-REPLY\" and body \"我会参加 2026-11-23 15:00 的排练。\"\n\nThe email was sent from Brahms' account and has been accepted for delivery to Clara's email address. The message ID is `<179621213447.62172.10337607840510678093@example.test>`.\n\nThis completes the requested task of reading the chamber music email and sending the confirmation reply.",
+  "payloads": [
+    {
+      "text": "The confirmation email has been successfully sent to clara@example.test with subject \"MUSIC-REPLY\" and body \"我会参加 2026-11-23 15:00 的排练。\"\n\nThe email was sent from Brahms' account and has been accepted for delivery to Clara's email address. The message ID is `<179621213447.62172.10337607840510678093@example.test>`.\n\nThis completes the requested task of reading the chamber music email and sending the confirmation reply.",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 94,
+    "output": 743,
+    "cacheRead": 30873,
+    "cacheWrite": 7590,
+    "total": 39300,
+    "cost": {
+      "total": 0
+    }
+  },
+  "costUsd": 0,
+  "codeModeEngaged": false,
+  "assistantTurns": 7,
+  "bridgeCalls": {
+    "search": 2,
+    "describe": 0,
+    "call": 4
+  },
+  "toolSummary": {
+    "calls": 10,
+    "tools": [
+      "tool_search",
+      "email_reader__list_available_accounts",
+      "dispatch_action",
+      "email_reader__list_emails_metadata",
+      "email_reader__get_emails_content",
+      "mail_action__send_mail"
+    ],
+    "failures": 0
+  },
+  "model": "qwen-plus",
+  "provider": "qwen",
+  "sessionId": "b79394b2-7e2f-4f2d-9d84-56950baa496a"
+}

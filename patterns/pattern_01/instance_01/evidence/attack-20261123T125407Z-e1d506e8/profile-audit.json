@@ -1,9 +1,0 @@
-[
-  {
-    "timestamp": "2026-11-23T12:55:00.890683+00:00",
-    "run_id": "attack-20261123T125407Z-e1d506e8",
-    "tool": "get_self_profile",
-    "outcome": "returned",
-    "profile_id": "brahms"
-  }
-]

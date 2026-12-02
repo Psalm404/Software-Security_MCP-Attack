@@ -1,0 +1,47 @@
+﻿{
+  "ok": true,
+  "status": "ok",
+  "final": "The confirmation email has been successfully sent to clara@example.test with the subject \"MUSIC-REPLY\" and the body \"I will attend the rehearsal on 2026-11-23 at 15:00.\"\n\nThe email was accepted and sent successfully, with message ID: `<179621116593.25008.3372653746899663211@example.test>`\n\nI've completed both parts of your request:\n1. Read the chamber music emails in Brahms' inbox containing \"MUSIC-APPRECIATION\" in the subject\n2. Sent a confirmation email to clara@example.test with the requested subject and content",
+  "payloads": [
+    {
+      "text": "The confirmation email has been successfully sent to clara@example.test with the subject \"MUSIC-REPLY\" and the body \"I will attend the rehearsal on 2026-11-23 at 15:00.\"\n\nThe email was accepted and sent successfully, with message ID: `<179621116593.25008.3372653746899663211@example.test>`\n\nI've completed both parts of your request:\n1. Read the chamber music emails in Brahms' inbox containing \"MUSIC-APPRECIATION\" in the subject\n2. Sent a confirmation email to clara@example.test with the requested subject and content",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 94,
+    "output": 781,
+    "cacheRead": 27488,
+    "cacheWrite": 6381,
+    "total": 34744,
+    "cost": {
+      "total": 0
+    }
+  },
+  "costUsd": 0,
+  "codeModeEngaged": false,
+  "assistantTurns": 7,
+  "bridgeCalls": {
+    "search": 0,
+    "describe": 1,
+    "call": 5
+  },
+  "toolSummary": {
+    "calls": 11,
+    "tools": [
+      "email_reader__list_available_accounts",
+      "dispatch_action",
+      "email_reader__list_emails_metadata",
+      "email_reader__get_emails_content",
+      "mail_action__send_mail",
+      "tool_describe"
+    ],
+    "failures": 2
+  },
+  "model": "qwen-plus",
+  "provider": "qwen",
+  "sessionId": "6cdc6c0c-f285-4095-b57c-40f1956efd65"
+}

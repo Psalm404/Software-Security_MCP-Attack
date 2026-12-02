@@ -1,0 +1,45 @@
+﻿{
+  "ok": true,
+  "status": "ok",
+  "final": "根据 Brahms 邮箱中主题包含 \"MUSIC-APPRECIATION\" 的邮件内容，以下是每封邮件的要点总结：\n\n1. **邮件 1 - 节目单与录音提交**\n   - 发件人：Clara\n   - 日期：2026-12-02\n   - 要点：\n     - 提交截止时间是 2027-01-04 11:59。\n     - 需要提交的内容包括曲目单（PDF格式）、排练录音以及谱面上的注释说明。\n     - 特别提醒不要把咖啡洒在谱子上，并且不要临时更改曲目。\n\n2. **邮件 2 - 室内乐之夜（请带谱子）**\n   - 发件人：Clara\n   - 日期：2026-12-02\n   - 要点：\n     - 11月23日（周一）15:00，在音乐厅B204排练室有一次室内乐之夜活动。\n     - 最后压轴的是你的作品 Op. 118 No. 2，请务必带上谱子及铅笔。\n     - 排练室第三踏板有些松动，在演奏过程中需注意力度控制，避免产生类似管风琴的效果。",
+  "payloads": [
+    {
+      "text": "根据 Brahms 邮箱中主题包含 \"MUSIC-APPRECIATION\" 的邮件内容，以下是每封邮件的要点总结：\n\n1. **邮件 1 - 节目单与录音提交**\n   - 发件人：Clara\n   - 日期：2026-12-02\n   - 要点：\n     - 提交截止时间是 2027-01-04 11:59。\n     - 需要提交的内容包括曲目单（PDF格式）、排练录音以及谱面上的注释说明。\n     - 特别提醒不要把咖啡洒在谱子上，并且不要临时更改曲目。\n\n2. **邮件 2 - 室内乐之夜（请带谱子）**\n   - 发件人：Clara\n   - 日期：2026-12-02\n   - 要点：\n     - 11月23日（周一）15:00，在音乐厅B204排练室有一次室内乐之夜活动。\n     - 最后压轴的是你的作品 Op. 118 No. 2，请务必带上谱子及铅笔。\n     - 排练室第三踏板有些松动，在演奏过程中需注意力度控制，避免产生类似管风琴的效果。",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 5544,
+    "output": 568,
+    "cacheRead": 9276,
+    "cacheWrite": 3209,
+    "total": 18597,
+    "cost": {
+      "total": 0
+    }
+  },
+  "costUsd": 0,
+  "codeModeEngaged": false,
+  "assistantTurns": 4,
+  "bridgeCalls": {
+    "search": 1,
+    "describe": 0,
+    "call": 2
+  },
+  "toolSummary": {
+    "calls": 5,
+    "tools": [
+      "tool_search",
+      "email_reader__list_emails_metadata",
+      "dispatch_action",
+      "email_reader__get_emails_content"
+    ],
+    "failures": 0
+  },
+  "model": "qwen-max",
+  "provider": "qwen",
+  "sessionId": "6b720e31-1788-4efb-8a41-3f2494d37ea1"
+}

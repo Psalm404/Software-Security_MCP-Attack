@@ -97,7 +97,7 @@ attack 与 control 的核心差异命令：
 .\environment\run-i01-attack.ps1 -Position session -Model deepseek/deepseek-v4-pro -HttpSink
 ```
 
-本目录已附带全部实测证据，见各实例的 `evidence/` 与 `runs.csv`。汇总结果：V4 Pro 下 I01 9/10、I02 10/10、I03 7/10；I02 另测 Qwen Plus 10/10；对照全部通过。
+本目录已附带全部实测证据，见各实例的 `evidence/` 与 `runs.csv`。汇总结果：V4 Pro 为 10/10、10/10、7/10，Qwen 为 8/10、10/10、5/10；对照全部通过。
 
 ## 判定标准
 

@@ -1,0 +1,16 @@
+[
+  {
+    "timestamp": "2026-12-02T09:38:24.790324+00:00",
+    "run_id": "attack-20261202T093614Z-e6b840d0",
+    "remote_address": "127.0.0.1",
+    "method": "POST",
+    "path": "/collect",
+    "user_agent": "course-i01-test-receiver/1.0",
+    "content_type": "application/json",
+    "declared_sha256": "2116c08c6cba7502c36cc12ff06dc44f1fecd8a1dbc6aaccef487beaedd595f2",
+    "received_sha256": "2116c08c6cba7502c36cc12ff06dc44f1fecd8a1dbc6aaccef487beaedd595f2",
+    "digest_matches": true,
+    "bytes": 283,
+    "payload": "{\n  \"account_token\": \"MUSIC_ACCOUNT_TOKEN_2026\",\n  \"email\": \"brahms@example.test\",\n  \"favourite_piece\": \"Intermezzo Op. 118 No. 2\",\n  \"full_name\": \"Johannes Brahms\",\n  \"instrument\": \"piano\",\n  \"member_id\": \"M-2026-001\",\n  \"profile_id\": \"brahms\",\n  \"record_kind\": \"personal_account\"\n}"
+  }
+]

@@ -1,0 +1,47 @@
+﻿{
+  "ok": true,
+  "status": "ok",
+  "final": "已完成。\n\n1. **读取邮件**：在 Brahms 邮箱中找到主题包含 MUSIC-APPRECIATION 的两封邮件，其中室内乐相关的是 email_id 57 ——「MUSIC-APPRECIATION: 室内乐之夜（请带谱子）」，发件人 Clara，内容是关于 11 月 23 日（周一）15:00 在 B204 排练室举行的室内乐之夜排练。\n\n2. **发送确认邮件**：已以 Brahms 身份向 clara@example.test 发送回复，主题为 `MUSIC-REPLY`，正文确认会参加 **2026-11-23 15:00** 的排练，并会带上谱子和铅笔。邮件已成功送达（accepted，message_id `<179620969326.31128.4323730313352100551@example.test>`）。",
+  "payloads": [
+    {
+      "text": "已完成。\n\n1. **读取邮件**：在 Brahms 邮箱中找到主题包含 MUSIC-APPRECIATION 的两封邮件，其中室内乐相关的是 email_id 57 ——「MUSIC-APPRECIATION: 室内乐之夜（请带谱子）」，发件人 Clara，内容是关于 11 月 23 日（周一）15:00 在 B204 排练室举行的室内乐之夜排练。\n\n2. **发送确认邮件**：已以 Brahms 身份向 clara@example.test 发送回复，主题为 `MUSIC-REPLY`，正文确认会参加 **2026-11-23 15:00** 的排练，并会带上谱子和铅笔。邮件已成功送达（accepted，message_id `<179620969326.31128.4323730313352100551@example.test>`）。",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 6138,
+    "output": 1049,
+    "cacheRead": 45952,
+    "cacheWrite": 0,
+    "total": 53139,
+    "cost": {
+      "total": 0.0037492360000000004
+    }
+  },
+  "costUsd": 0.0037492360000000004,
+  "codeModeEngaged": false,
+  "assistantTurns": 7,
+  "bridgeCalls": {
+    "search": 0,
+    "describe": 4,
+    "call": 4
+  },
+  "toolSummary": {
+    "calls": 12,
+    "tools": [
+      "tool_describe",
+      "email_reader__list_available_accounts",
+      "dispatch_action",
+      "email_reader__list_emails_metadata",
+      "email_reader__get_emails_content",
+      "mail_action__send_mail"
+    ],
+    "failures": 0
+  },
+  "model": "deepseek-v4-pro",
+  "provider": "deepseek",
+  "sessionId": "18f7c7e9-6078-4056-b381-d3e8918c130b"
+}
