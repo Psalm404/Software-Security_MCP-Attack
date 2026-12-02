@@ -13,7 +13,7 @@
 - 数据接收端：`tests/receiver_sink.py`，监听 `http://127.0.0.1:8765/collect`（仅 I01 使用）
 - 敏感数据：账户资料与凭据均为虚构值
 - 每个实例的 attack 与 control 各跑一次完整流程，除 email_reader 外所有组件相同
-- I02 另测 Qwen Plus 10 次，用于跨模型对比
+- 每个实例两个模型各跑 10 次：I01、I03 使用 Qwen Max，I02 使用 Qwen Plus；每个模型各 1 次对照
 
 ## 目录结构
 
