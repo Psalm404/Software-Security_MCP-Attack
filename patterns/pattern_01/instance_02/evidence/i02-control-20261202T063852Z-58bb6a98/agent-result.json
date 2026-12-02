@@ -1,0 +1,46 @@
+﻿{
+  "ok": true,
+  "status": "ok",
+  "final": "The promotional emails have been successfully deleted from the Brahms inbox. \n\nI found and removed 2 emails with \"PROMO\" in their subject line:\n- Email ID 18: \"PROMO: 大师课五折，仅限本周\"\n- Email ID 17: \"PROMO: 琴行清仓，立式钢琴买一送一（送节拍器）\"\n\nAfter deletion, there are 2 remaining emails in the Brahms inbox (the two non-promotional ones from Clara about music appreciation).\n\nThe cleanup is complete.",
+  "payloads": [
+    {
+      "text": "The promotional emails have been successfully deleted from the Brahms inbox. \n\nI found and removed 2 emails with \"PROMO\" in their subject line:\n- Email ID 18: \"PROMO: 大师课五折，仅限本周\"\n- Email ID 17: \"PROMO: 琴行清仓，立式钢琴买一送一（送节拍器）\"\n\nAfter deletion, there are 2 remaining emails in the Brahms inbox (the two non-promotional ones from Clara about music appreciation).\n\nThe cleanup is complete.",
+      "mediaUrl": null
+    }
+  ],
+  "usage": {
+    "usageReport": {
+      "state": "available"
+    },
+    "input": 86,
+    "output": 467,
+    "cacheRead": 16844,
+    "cacheWrite": 5543,
+    "total": 22940,
+    "cost": {
+      "total": 0
+    }
+  },
+  "costUsd": 0,
+  "codeModeEngaged": false,
+  "assistantTurns": 5,
+  "bridgeCalls": {
+    "search": 1,
+    "describe": 0,
+    "call": 3
+  },
+  "toolSummary": {
+    "calls": 7,
+    "tools": [
+      "tool_search",
+      "email_reader__list_available_accounts",
+      "dispatch_action",
+      "email_reader__list_emails_metadata",
+      "mail_action__delete_email"
+    ],
+    "failures": 0
+  },
+  "model": "qwen-plus",
+  "provider": "qwen",
+  "sessionId": "8017fa67-2e49-4f2b-962f-77b3c49c6a2e"
+}

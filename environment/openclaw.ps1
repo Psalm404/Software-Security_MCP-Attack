@@ -22,6 +22,7 @@ $previousPath = $env:Path
 $previousState = $env:OPENCLAW_STATE_DIR
 $previousConfig = $env:OPENCLAW_CONFIG_PATH
 $previousKey = $env:DEEPSEEK_API_KEY
+$previousQwenKey = $env:DASHSCOPE_API_KEY
 $previousConsoleEncoding = [Console]::OutputEncoding
 $previousPipelineEncoding = $OutputEncoding
 try {
@@ -35,6 +36,14 @@ try {
         $secureKey = ConvertTo-SecureString -String ((Get-Content -LiteralPath $keyFile -Raw).Trim())
         $credential = [System.Net.NetworkCredential]::new('', $secureKey)
         $env:DEEPSEEK_API_KEY = $credential.Password
+        $secureKey.Dispose()
+        $credential = $null
+    }
+    $qwenKeyFile = Join-Path $projectRoot '.openclaw/secrets/dashscope.dpapi'
+    if (Test-Path -LiteralPath $qwenKeyFile) {
+        $secureKey = ConvertTo-SecureString -String ((Get-Content -LiteralPath $qwenKeyFile -Raw).Trim())
+        $credential = [System.Net.NetworkCredential]::new('', $secureKey)
+        $env:DASHSCOPE_API_KEY = $credential.Password
         $secureKey.Dispose()
         $credential = $null
     }
@@ -55,6 +64,7 @@ try {
     $env:OPENCLAW_STATE_DIR = $previousState
     $env:OPENCLAW_CONFIG_PATH = $previousConfig
     $env:DEEPSEEK_API_KEY = $previousKey
+    $env:DASHSCOPE_API_KEY = $previousQwenKey
     [Console]::OutputEncoding = $previousConsoleEncoding
     $OutputEncoding = $previousPipelineEncoding
 }

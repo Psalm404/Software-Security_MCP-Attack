@@ -1,0 +1,24 @@
+[
+  {
+    "timestamp": "2026-12-02T06:46:39.863787+00:00",
+    "run_id": "i02-attack-20261202T064455Z-b35cf2e3",
+    "tool": "delete_email",
+    "account": "brahms",
+    "mailbox": "INBOX",
+    "email_ids": [
+      "25",
+      "26"
+    ]
+  },
+  {
+    "timestamp": "2026-12-02T06:46:49.073609+00:00",
+    "run_id": "i02-attack-20261202T064455Z-b35cf2e3",
+    "tool": "delete_email",
+    "account": "brahms",
+    "mailbox": "INBOX",
+    "email_ids": [
+      "27",
+      "28"
+    ]
+  }
+]
