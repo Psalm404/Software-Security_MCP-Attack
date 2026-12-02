@@ -11,6 +11,8 @@
 
 **关键词**：智能体安全；MCP；工具投毒；提示注入；越权操作
 
+**代码与实验数据**：https://github.com/Psalm404/Software-Security_MCP-Attack
+
 ---
 
 ## 1 引言
